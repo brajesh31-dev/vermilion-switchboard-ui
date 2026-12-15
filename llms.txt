@@ -1,0 +1,9 @@
+# Vermilion Switchboard UI
+
+Original browser switching desk controls by Brajesh Kumar.
+
+- [Signal matrix](signal-matrix/)
+- [Pan trim](pan-trim/)
+- [Cue counter](cue-counter/)
+- [API](docs/API.md)
+- [Verification](docs/VERIFICATION.md)
