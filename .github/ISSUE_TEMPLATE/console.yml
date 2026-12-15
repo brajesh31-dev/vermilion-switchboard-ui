@@ -1,0 +1,22 @@
+name: Switching desk issue
+description: Report routing, pan, cue, gallery, or packaging behavior.
+title: "[Bug]: "
+body:
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Tool
+      options:
+        - Signal Matrix
+        - Pan Trim
+        - Cue Counter
+        - Gallery or package
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Expected result and steps
+      description: Include exact version, route, routing mode or numeric controls, browser, and reduced-motion setting.
+    validations:
+      required: true
