@@ -1,0 +1,12 @@
+{
+  "name": "@brajesh31-dev/vermilion-switchboard-ui-signal-matrix",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "description": "Signal matrix for an analog desk interface.",
+  "exports": "./signal-matrix.js",
+  "files": [
+    "signal-matrix.js"
+  ]
+}
