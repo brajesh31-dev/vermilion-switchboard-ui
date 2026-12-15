@@ -2,8 +2,9 @@
 
 ```sh
 npm test
-npm install --no-save --no-package-lock playwright
-npx playwright install chromium
+npm ci
+npm run build
+npx playwright install chromium # only if no Chromium is present
 npm run test:browser
 ```
 
