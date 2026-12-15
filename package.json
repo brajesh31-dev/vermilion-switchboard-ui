@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/vermilion-switchboard-ui",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "description": "Standalone analog audio switching desk interfaces, without audio playback.",
+  "exports": {
+    ".": "./vermilion-switchboard-ui.js",
+    "./matrix": "./signal-matrix/signal-matrix.js",
+    "./pan": "./pan-trim/pan-trim.js",
+    "./cue": "./cue-counter/cue-counter.js"
+  },
+  "files": [
+    "vermilion-switchboard-ui.js",
+    "signal-matrix/signal-matrix.js",
+    "pan-trim/pan-trim.js",
+    "cue-counter/cue-counter.js"
+  ],
+  "scripts": {
+    "test": "node --test tests/package.test.mjs",
+    "test:browser": "node tests/chromium.mjs"
+  }
+}
