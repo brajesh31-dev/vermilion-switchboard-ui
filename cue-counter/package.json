@@ -1,0 +1,12 @@
+{
+  "name": "@brajesh31-dev/vermilion-switchboard-ui-cue-counter",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "description": "Cue counter for an analog desk interface.",
+  "exports": "./cue-counter.js",
+  "files": [
+    "cue-counter.js"
+  ]
+}
