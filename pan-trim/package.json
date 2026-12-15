@@ -1,0 +1,12 @@
+{
+  "name": "@brajesh31-dev/vermilion-switchboard-ui-pan-trim",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "description": "Pan trim for an analog desk interface.",
+  "exports": "./pan-trim.js",
+  "files": [
+    "pan-trim.js"
+  ]
+}
