@@ -15,10 +15,26 @@
     "vermilion-switchboard-ui.js",
     "signal-matrix/signal-matrix.js",
     "pan-trim/pan-trim.js",
-    "cue-counter/cue-counter.js"
+    "cue-counter/cue-counter.js",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
   ],
   "scripts": {
     "test": "node --test tests/package.test.mjs",
-    "test:browser": "node tests/chromium.mjs"
-  }
+    "test:browser": "node tests/chromium.mjs",
+    "build": "node tools/build.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/vermilion-switchboard-ui.git"
+  },
+  "homepage": "https://brajesh31-dev.github.io/vermilion-switchboard-ui/",
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  },
+  "sideEffects": true
 }
